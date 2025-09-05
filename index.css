@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&display=swap');
+html,
+body {
+    height: 100%;
+    margin: 0px;
+    font-size: 20px;
+    font-family: "Baloo Bhai 2", sans-serif;
+    font-weight: 400;
+    line-height: 1.8em;
+    color: #666;
+}
+.img1{
+    background-image: url(image/image1.png);
+    min-height: 100%;
+}
+.ptext{
+    position: absolute;
+    width: 90%;
+    top: 50%;
+    text-align: center;
+    font-size: 35px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+.bgtext{
+    background: #313131;
+    color: #fff;
+    padding: 10px;
+}
+.img2{
+    background-image: url(image/image2.png);
+    min-height: 100%;
+}
+.img3{
+    background-image: url(image/image3.png);
+    min-height: 100%;
+}
+.img1,.img2,.img3{
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+}
+
+section{
+    padding: 50px 80px;
+    text-align: center;
+    background:white;
+    color: gray;
+}
+.section_Dark{
+    padding: 50px 80px;
+    text-align: center;
+    background:rgb(23, 22, 22);
+    color: white;
+}
+.section_Nature{
+    padding: 50px 80px;
+    text-align: center;
+    background:cornflowerblue;
+    color:black;
+}
